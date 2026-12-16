@@ -11,7 +11,7 @@ st.set_page_config(
 )
 
 # Load Dataset
-DATA_PATH = Path(__file__).resolve().parents[1] / "Security_Logs.csv"
+DATA_PATH = Path(__file__).resolve().parents[1] / "data" / "Security_Logs_Sanitized.csv"
 
 df = pd.read_csv(DATA_PATH)
 
