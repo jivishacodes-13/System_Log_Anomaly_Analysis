@@ -1,0 +1,1074 @@
+﻿"TimeCreated","Id","ProviderName","LevelDisplayName","TaskDisplayName","MachineName","Message"
+"14-12-2026 21:31:03","4798","Microsoft-Windows-Security-Auditing","Log Always","User Account Management","jivisha","A user's local group membership was enumerated.
+
+Subject:
+	Security ID:		S-1-5-18
+	Account Name:		JIVISHA$
+	Account Domain:		WORKGROUP
+	Logon ID:		0x3E7
+
+User:
+	Security ID:		S-1-5-21-1064118178-836168352-3842648122-1001
+	Account Name:		jivis
+	Account Domain:		jivisha
+
+Process Information:
+	Process ID:		0x41c4
+	Process Name:		C:\Windows\System32\svchost.exe"
+"14-12-2026 21:31:03","4798","Microsoft-Windows-Security-Auditing","Log Always","User Account Management","jivisha","A user's local group membership was enumerated.
+
+Subject:
+	Security ID:		S-1-5-18
+	Account Name:		JIVISHA$
+	Account Domain:		WORKGROUP
+	Logon ID:		0x3E7
+
+User:
+	Security ID:		S-1-5-21-1064118178-836168352-3842648122-501
+	Account Name:		Guest
+	Account Domain:		jivisha
+
+Process Information:
+	Process ID:		0x41c4
+	Process Name:		C:\Windows\System32\svchost.exe"
+"14-12-2026 21:31:03","4798","Microsoft-Windows-Security-Auditing","Log Always","User Account Management","jivisha","A user's local group membership was enumerated.
+
+Subject:
+	Security ID:		S-1-5-18
+	Account Name:		JIVISHA$
+	Account Domain:		WORKGROUP
+	Logon ID:		0x3E7
+
+User:
+	Security ID:		S-1-5-21-1064118178-836168352-3842648122-503
+	Account Name:		DefaultAccount
+	Account Domain:		jivisha
+
+Process Information:
+	Process ID:		0x41c4
+	Process Name:		C:\Windows\System32\svchost.exe"
+"14-12-2026 21:31:03","4798","Microsoft-Windows-Security-Auditing","Log Always","User Account Management","jivisha","A user's local group membership was enumerated.
+
+Subject:
+	Security ID:		S-1-5-18
+	Account Name:		JIVISHA$
+	Account Domain:		WORKGROUP
+	Logon ID:		0x3E7
+
+User:
+	Security ID:		S-1-5-21-1064118178-836168352-3842648122-500
+	Account Name:		Administrator
+	Account Domain:		jivisha
+
+Process Information:
+	Process ID:		0x41c4
+	Process Name:		C:\Windows\System32\svchost.exe"
+"14-12-2026 21:31:03","4798","Microsoft-Windows-Security-Auditing","Log Always","User Account Management","jivisha","A user's local group membership was enumerated.
+
+Subject:
+	Security ID:		S-1-5-18
+	Account Name:		JIVISHA$
+	Account Domain:		WORKGROUP
+	Logon ID:		0x3E7
+
+User:
+	Security ID:		S-1-5-21-1064118178-836168352-3842648122-1001
+	Account Name:		jivis
+	Account Domain:		jivisha
+
+Process Information:
+	Process ID:		0x41c4
+	Process Name:		C:\Windows\System32\svchost.exe"
+"14-12-2026 21:31:03","4798","Microsoft-Windows-Security-Auditing","Log Always","User Account Management","jivisha","A user's local group membership was enumerated.
+
+Subject:
+	Security ID:		S-1-5-18
+	Account Name:		JIVISHA$
+	Account Domain:		WORKGROUP
+	Logon ID:		0x3E7
+
+User:
+	Security ID:		S-1-5-21-1064118178-836168352-3842648122-501
+	Account Name:		Guest
+	Account Domain:		jivisha
+
+Process Information:
+	Process ID:		0x41c4
+	Process Name:		C:\Windows\System32\svchost.exe"
+"14-12-2026 21:31:03","4798","Microsoft-Windows-Security-Auditing","Log Always","User Account Management","jivisha","A user's local group membership was enumerated.
+
+Subject:
+	Security ID:		S-1-5-18
+	Account Name:		JIVISHA$
+	Account Domain:		WORKGROUP
+	Logon ID:		0x3E7
+
+User:
+	Security ID:		S-1-5-21-1064118178-836168352-3842648122-503
+	Account Name:		DefaultAccount
+	Account Domain:		jivisha
+
+Process Information:
+	Process ID:		0x41c4
+	Process Name:		C:\Windows\System32\svchost.exe"
+"14-12-2026 21:31:03","4798","Microsoft-Windows-Security-Auditing","Log Always","User Account Management","jivisha","A user's local group membership was enumerated.
+
+Subject:
+	Security ID:		S-1-5-18
+	Account Name:		JIVISHA$
+	Account Domain:		WORKGROUP
+	Logon ID:		0x3E7
+
+User:
+	Security ID:		S-1-5-21-1064118178-836168352-3842648122-500
+	Account Name:		Administrator
+	Account Domain:		jivisha
+
+Process Information:
+	Process ID:		0x41c4
+	Process Name:		C:\Windows\System32\svchost.exe"
+"14-12-2026 21:31:03","5382","Microsoft-Windows-Security-Auditing","Log Always","User Account Management","jivisha","Vault credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1064118178-836168352-3842648122-1001
+	Account Name:		jivis
+	Account Domain:		JIVISHA
+	Logon ID:		0x3A74F236
+
+This event occurs when a user reads a stored vault credential."
+"14-12-2026 21:31:01","4798","Microsoft-Windows-Security-Auditing","Log Always","User Account Management","jivisha","A user's local group membership was enumerated.
+
+Subject:
+	Security ID:		S-1-5-18
+	Account Name:		JIVISHA$
+	Account Domain:		WORKGROUP
+	Logon ID:		0x3E7
+
+User:
+	Security ID:		S-1-5-21-1064118178-836168352-3842648122-1001
+	Account Name:		jivis
+	Account Domain:		jivisha
+
+Process Information:
+	Process ID:		0x41c4
+	Process Name:		C:\Windows\System32\svchost.exe"
+"14-12-2026 21:31:01","4798","Microsoft-Windows-Security-Auditing","Log Always","User Account Management","jivisha","A user's local group membership was enumerated.
+
+Subject:
+	Security ID:		S-1-5-18
+	Account Name:		JIVISHA$
+	Account Domain:		WORKGROUP
+	Logon ID:		0x3E7
+
+User:
+	Security ID:		S-1-5-21-1064118178-836168352-3842648122-501
+	Account Name:		Guest
+	Account Domain:		jivisha
+
+Process Information:
+	Process ID:		0x41c4
+	Process Name:		C:\Windows\System32\svchost.exe"
+"14-12-2026 21:31:01","4798","Microsoft-Windows-Security-Auditing","Log Always","User Account Management","jivisha","A user's local group membership was enumerated.
+
+Subject:
+	Security ID:		S-1-5-18
+	Account Name:		JIVISHA$
+	Account Domain:		WORKGROUP
+	Logon ID:		0x3E7
+
+User:
+	Security ID:		S-1-5-21-1064118178-836168352-3842648122-503
+	Account Name:		DefaultAccount
+	Account Domain:		jivisha
+
+Process Information:
+	Process ID:		0x41c4
+	Process Name:		C:\Windows\System32\svchost.exe"
+"14-12-2026 21:31:01","4798","Microsoft-Windows-Security-Auditing","Log Always","User Account Management","jivisha","A user's local group membership was enumerated.
+
+Subject:
+	Security ID:		S-1-5-18
+	Account Name:		JIVISHA$
+	Account Domain:		WORKGROUP
+	Logon ID:		0x3E7
+
+User:
+	Security ID:		S-1-5-21-1064118178-836168352-3842648122-500
+	Account Name:		Administrator
+	Account Domain:		jivisha
+
+Process Information:
+	Process ID:		0x41c4
+	Process Name:		C:\Windows\System32\svchost.exe"
+"14-12-2026 21:31:01","4798","Microsoft-Windows-Security-Auditing","Log Always","User Account Management","jivisha","A user's local group membership was enumerated.
+
+Subject:
+	Security ID:		S-1-5-18
+	Account Name:		JIVISHA$
+	Account Domain:		WORKGROUP
+	Logon ID:		0x3E7
+
+User:
+	Security ID:		S-1-5-21-1064118178-836168352-3842648122-1001
+	Account Name:		jivis
+	Account Domain:		jivisha
+
+Process Information:
+	Process ID:		0x41c4
+	Process Name:		C:\Windows\System32\svchost.exe"
+"14-12-2026 21:31:01","4798","Microsoft-Windows-Security-Auditing","Log Always","User Account Management","jivisha","A user's local group membership was enumerated.
+
+Subject:
+	Security ID:		S-1-5-18
+	Account Name:		JIVISHA$
+	Account Domain:		WORKGROUP
+	Logon ID:		0x3E7
+
+User:
+	Security ID:		S-1-5-21-1064118178-836168352-3842648122-501
+	Account Name:		Guest
+	Account Domain:		jivisha
+
+Process Information:
+	Process ID:		0x41c4
+	Process Name:		C:\Windows\System32\svchost.exe"
+"14-12-2026 21:31:01","4798","Microsoft-Windows-Security-Auditing","Log Always","User Account Management","jivisha","A user's local group membership was enumerated.
+
+Subject:
+	Security ID:		S-1-5-18
+	Account Name:		JIVISHA$
+	Account Domain:		WORKGROUP
+	Logon ID:		0x3E7
+
+User:
+	Security ID:		S-1-5-21-1064118178-836168352-3842648122-503
+	Account Name:		DefaultAccount
+	Account Domain:		jivisha
+
+Process Information:
+	Process ID:		0x41c4
+	Process Name:		C:\Windows\System32\svchost.exe"
+"14-12-2026 21:31:01","4798","Microsoft-Windows-Security-Auditing","Log Always","User Account Management","jivisha","A user's local group membership was enumerated.
+
+Subject:
+	Security ID:		S-1-5-18
+	Account Name:		JIVISHA$
+	Account Domain:		WORKGROUP
+	Logon ID:		0x3E7
+
+User:
+	Security ID:		S-1-5-21-1064118178-836168352-3842648122-500
+	Account Name:		Administrator
+	Account Domain:		jivisha
+
+Process Information:
+	Process ID:		0x41c4
+	Process Name:		C:\Windows\System32\svchost.exe"
+"14-12-2026 21:30:57","4798","Microsoft-Windows-Security-Auditing","Log Always","User Account Management","jivisha","A user's local group membership was enumerated.
+
+Subject:
+	Security ID:		S-1-5-18
+	Account Name:		JIVISHA$
+	Account Domain:		WORKGROUP
+	Logon ID:		0x3E7
+
+User:
+	Security ID:		S-1-5-21-1064118178-836168352-3842648122-1001
+	Account Name:		jivis
+	Account Domain:		jivisha
+
+Process Information:
+	Process ID:		0x41c4
+	Process Name:		C:\Windows\System32\svchost.exe"
+"14-12-2026 21:30:57","4798","Microsoft-Windows-Security-Auditing","Log Always","User Account Management","jivisha","A user's local group membership was enumerated.
+
+Subject:
+	Security ID:		S-1-5-18
+	Account Name:		JIVISHA$
+	Account Domain:		WORKGROUP
+	Logon ID:		0x3E7
+
+User:
+	Security ID:		S-1-5-21-1064118178-836168352-3842648122-501
+	Account Name:		Guest
+	Account Domain:		jivisha
+
+Process Information:
+	Process ID:		0x41c4
+	Process Name:		C:\Windows\System32\svchost.exe"
+"14-12-2026 21:30:57","4798","Microsoft-Windows-Security-Auditing","Log Always","User Account Management","jivisha","A user's local group membership was enumerated.
+
+Subject:
+	Security ID:		S-1-5-18
+	Account Name:		JIVISHA$
+	Account Domain:		WORKGROUP
+	Logon ID:		0x3E7
+
+User:
+	Security ID:		S-1-5-21-1064118178-836168352-3842648122-503
+	Account Name:		DefaultAccount
+	Account Domain:		jivisha
+
+Process Information:
+	Process ID:		0x41c4
+	Process Name:		C:\Windows\System32\svchost.exe"
+"14-12-2026 21:30:57","4798","Microsoft-Windows-Security-Auditing","Log Always","User Account Management","jivisha","A user's local group membership was enumerated.
+
+Subject:
+	Security ID:		S-1-5-18
+	Account Name:		JIVISHA$
+	Account Domain:		WORKGROUP
+	Logon ID:		0x3E7
+
+User:
+	Security ID:		S-1-5-21-1064118178-836168352-3842648122-500
+	Account Name:		Administrator
+	Account Domain:		jivisha
+
+Process Information:
+	Process ID:		0x41c4
+	Process Name:		C:\Windows\System32\svchost.exe"
+"14-12-2026 21:30:57","4798","Microsoft-Windows-Security-Auditing","Log Always","User Account Management","jivisha","A user's local group membership was enumerated.
+
+Subject:
+	Security ID:		S-1-5-18
+	Account Name:		JIVISHA$
+	Account Domain:		WORKGROUP
+	Logon ID:		0x3E7
+
+User:
+	Security ID:		S-1-5-21-1064118178-836168352-3842648122-1001
+	Account Name:		jivis
+	Account Domain:		jivisha
+
+Process Information:
+	Process ID:		0x41c4
+	Process Name:		C:\Windows\System32\svchost.exe"
+"14-12-2026 21:30:57","4798","Microsoft-Windows-Security-Auditing","Log Always","User Account Management","jivisha","A user's local group membership was enumerated.
+
+Subject:
+	Security ID:		S-1-5-18
+	Account Name:		JIVISHA$
+	Account Domain:		WORKGROUP
+	Logon ID:		0x3E7
+
+User:
+	Security ID:		S-1-5-21-1064118178-836168352-3842648122-501
+	Account Name:		Guest
+	Account Domain:		jivisha
+
+Process Information:
+	Process ID:		0x41c4
+	Process Name:		C:\Windows\System32\svchost.exe"
+"14-12-2026 21:30:57","4798","Microsoft-Windows-Security-Auditing","Log Always","User Account Management","jivisha","A user's local group membership was enumerated.
+
+Subject:
+	Security ID:		S-1-5-18
+	Account Name:		JIVISHA$
+	Account Domain:		WORKGROUP
+	Logon ID:		0x3E7
+
+User:
+	Security ID:		S-1-5-21-1064118178-836168352-3842648122-503
+	Account Name:		DefaultAccount
+	Account Domain:		jivisha
+
+Process Information:
+	Process ID:		0x41c4
+	Process Name:		C:\Windows\System32\svchost.exe"
+"14-12-2026 21:30:57","4798","Microsoft-Windows-Security-Auditing","Log Always","User Account Management","jivisha","A user's local group membership was enumerated.
+
+Subject:
+	Security ID:		S-1-5-18
+	Account Name:		JIVISHA$
+	Account Domain:		WORKGROUP
+	Logon ID:		0x3E7
+
+User:
+	Security ID:		S-1-5-21-1064118178-836168352-3842648122-500
+	Account Name:		Administrator
+	Account Domain:		jivisha
+
+Process Information:
+	Process ID:		0x41c4
+	Process Name:		C:\Windows\System32\svchost.exe"
+"14-12-2026 21:30:24","4799","Microsoft-Windows-Security-Auditing","Log Always","Security Group Management","jivisha","A security-enabled local group membership was enumerated.
+
+Subject:
+	Security ID:		S-1-5-18
+	Account Name:		JIVISHA$
+	Account Domain:		WORKGROUP
+	Logon ID:		0x3E7
+
+Group:
+	Security ID:		S-1-5-32-544
+	Group Name:		Administrators
+	Group Domain:		Builtin
+
+Process Information:
+	Process ID:		0x7bac
+	Process Name:		C:\Windows\System32\SearchIndexer.exe"
+"14-12-2026 21:30:24","4672","Microsoft-Windows-Security-Auditing","Log Always","Special Logon","jivisha","Special privileges assigned to new logon.
+
+Subject:
+	Security ID:		S-1-5-18
+	Account Name:		SYSTEM
+	Account Domain:		NT AUTHORITY
+	Logon ID:		0x3E7
+
+Privileges:		SeAssignPrimaryTokenPrivilege
+			SeTcbPrivilege
+			SeSecurityPrivilege
+			SeTakeOwnershipPrivilege
+			SeLoadDriverPrivilege
+			SeBackupPrivilege
+			SeRestorePrivilege
+			SeDebugPrivilege
+			SeAuditPrivilege
+			SeSystemEnvironmentPrivilege
+			SeImpersonatePrivilege
+			SeDelegateSessionUserImpersonatePrivilege"
+"14-12-2026 21:30:24","4624","Microsoft-Windows-Security-Auditing","Log Always","Logon","jivisha","An account was successfully logged on.
+
+Subject:
+	Security ID:		S-1-5-18
+	Account Name:		JIVISHA$
+	Account Domain:		WORKGROUP
+	Logon ID:		0x3E7
+
+Logon Information:
+	Logon Type:		5
+	Restricted Admin Mode:	-
+	Remote Credential Guard:	-
+	Virtual Account:		No
+	Elevated Token:		Yes
+
+Impersonation Level:		Impersonation
+
+New Logon:
+	Security ID:		S-1-5-18
+	Account Name:		SYSTEM
+	Account Domain:		NT AUTHORITY
+	Logon ID:		0x3E7
+	Linked Logon ID:		0x0
+	Network Account Name:	-
+	Network Account Domain:	-
+	Logon GUID:		{00000000-0000-0000-0000-000000000000}
+
+Process Information:
+	Process ID:		0x538
+	Process Name:		C:\Windows\System32\services.exe
+
+Network Information:
+	Workstation Name:	-
+	Source Network Address:	-
+	Source Port:		-
+
+Detailed Authentication Information:
+	Logon Process:		Advapi  
+	Authentication Package:	Negotiate
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon session is created. It is generated on the computer that was accessed.
+
+The subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The logon type field indicates the kind of logon that occurred. The most common types are 2 (interactive) and 3 (network).
+
+The New Logon fields indicate the account for whom the new logon was created, i.e. the account that was logged on.
+
+The network fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The impersonation level field indicates the extent to which a process in the logon session can impersonate.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Logon GUID is a unique identifier that can be used to correlate this event with a KDC event.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+"14-12-2026 21:30:12","4798","Microsoft-Windows-Security-Auditing","Log Always","User Account Management","jivisha","A user's local group membership was enumerated.
+
+Subject:
+	Security ID:		S-1-5-18
+	Account Name:		JIVISHA$
+	Account Domain:		WORKGROUP
+	Logon ID:		0x3E7
+
+User:
+	Security ID:		S-1-5-21-1064118178-836168352-3842648122-1001
+	Account Name:		jivis
+	Account Domain:		jivisha
+
+Process Information:
+	Process ID:		0x41c4
+	Process Name:		C:\Windows\System32\svchost.exe"
+"14-12-2026 21:30:12","4798","Microsoft-Windows-Security-Auditing","Log Always","User Account Management","jivisha","A user's local group membership was enumerated.
+
+Subject:
+	Security ID:		S-1-5-18
+	Account Name:		JIVISHA$
+	Account Domain:		WORKGROUP
+	Logon ID:		0x3E7
+
+User:
+	Security ID:		S-1-5-21-1064118178-836168352-3842648122-501
+	Account Name:		Guest
+	Account Domain:		jivisha
+
+Process Information:
+	Process ID:		0x41c4
+	Process Name:		C:\Windows\System32\svchost.exe"
+"14-12-2026 21:30:12","4798","Microsoft-Windows-Security-Auditing","Log Always","User Account Management","jivisha","A user's local group membership was enumerated.
+
+Subject:
+	Security ID:		S-1-5-18
+	Account Name:		JIVISHA$
+	Account Domain:		WORKGROUP
+	Logon ID:		0x3E7
+
+User:
+	Security ID:		S-1-5-21-1064118178-836168352-3842648122-503
+	Account Name:		DefaultAccount
+	Account Domain:		jivisha
+
+Process Information:
+	Process ID:		0x41c4
+	Process Name:		C:\Windows\System32\svchost.exe"
+"14-12-2026 21:30:12","4798","Microsoft-Windows-Security-Auditing","Log Always","User Account Management","jivisha","A user's local group membership was enumerated.
+
+Subject:
+	Security ID:		S-1-5-18
+	Account Name:		JIVISHA$
+	Account Domain:		WORKGROUP
+	Logon ID:		0x3E7
+
+User:
+	Security ID:		S-1-5-21-1064118178-836168352-3842648122-500
+	Account Name:		Administrator
+	Account Domain:		jivisha
+
+Process Information:
+	Process ID:		0x41c4
+	Process Name:		C:\Windows\System32\svchost.exe"
+"14-12-2026 21:30:12","4798","Microsoft-Windows-Security-Auditing","Log Always","User Account Management","jivisha","A user's local group membership was enumerated.
+
+Subject:
+	Security ID:		S-1-5-18
+	Account Name:		JIVISHA$
+	Account Domain:		WORKGROUP
+	Logon ID:		0x3E7
+
+User:
+	Security ID:		S-1-5-21-1064118178-836168352-3842648122-1001
+	Account Name:		jivis
+	Account Domain:		jivisha
+
+Process Information:
+	Process ID:		0x41c4
+	Process Name:		C:\Windows\System32\svchost.exe"
+"14-12-2026 21:30:12","4798","Microsoft-Windows-Security-Auditing","Log Always","User Account Management","jivisha","A user's local group membership was enumerated.
+
+Subject:
+	Security ID:		S-1-5-18
+	Account Name:		JIVISHA$
+	Account Domain:		WORKGROUP
+	Logon ID:		0x3E7
+
+User:
+	Security ID:		S-1-5-21-1064118178-836168352-3842648122-501
+	Account Name:		Guest
+	Account Domain:		jivisha
+
+Process Information:
+	Process ID:		0x41c4
+	Process Name:		C:\Windows\System32\svchost.exe"
+"14-12-2026 21:30:12","4798","Microsoft-Windows-Security-Auditing","Log Always","User Account Management","jivisha","A user's local group membership was enumerated.
+
+Subject:
+	Security ID:		S-1-5-18
+	Account Name:		JIVISHA$
+	Account Domain:		WORKGROUP
+	Logon ID:		0x3E7
+
+User:
+	Security ID:		S-1-5-21-1064118178-836168352-3842648122-503
+	Account Name:		DefaultAccount
+	Account Domain:		jivisha
+
+Process Information:
+	Process ID:		0x41c4
+	Process Name:		C:\Windows\System32\svchost.exe"
+"14-12-2026 21:30:12","4798","Microsoft-Windows-Security-Auditing","Log Always","User Account Management","jivisha","A user's local group membership was enumerated.
+
+Subject:
+	Security ID:		S-1-5-18
+	Account Name:		JIVISHA$
+	Account Domain:		WORKGROUP
+	Logon ID:		0x3E7
+
+User:
+	Security ID:		S-1-5-21-1064118178-836168352-3842648122-500
+	Account Name:		Administrator
+	Account Domain:		jivisha
+
+Process Information:
+	Process ID:		0x41c4
+	Process Name:		C:\Windows\System32\svchost.exe"
+"14-12-2026 21:30:08","4798","Microsoft-Windows-Security-Auditing","Log Always","User Account Management","jivisha","A user's local group membership was enumerated.
+
+Subject:
+	Security ID:		S-1-5-18
+	Account Name:		JIVISHA$
+	Account Domain:		WORKGROUP
+	Logon ID:		0x3E7
+
+User:
+	Security ID:		S-1-5-21-1064118178-836168352-3842648122-1001
+	Account Name:		jivis
+	Account Domain:		jivisha
+
+Process Information:
+	Process ID:		0x41c4
+	Process Name:		C:\Windows\System32\svchost.exe"
+"14-12-2026 21:30:08","4798","Microsoft-Windows-Security-Auditing","Log Always","User Account Management","jivisha","A user's local group membership was enumerated.
+
+Subject:
+	Security ID:		S-1-5-18
+	Account Name:		JIVISHA$
+	Account Domain:		WORKGROUP
+	Logon ID:		0x3E7
+
+User:
+	Security ID:		S-1-5-21-1064118178-836168352-3842648122-501
+	Account Name:		Guest
+	Account Domain:		jivisha
+
+Process Information:
+	Process ID:		0x41c4
+	Process Name:		C:\Windows\System32\svchost.exe"
+"14-12-2026 21:30:08","4798","Microsoft-Windows-Security-Auditing","Log Always","User Account Management","jivisha","A user's local group membership was enumerated.
+
+Subject:
+	Security ID:		S-1-5-18
+	Account Name:		JIVISHA$
+	Account Domain:		WORKGROUP
+	Logon ID:		0x3E7
+
+User:
+	Security ID:		S-1-5-21-1064118178-836168352-3842648122-503
+	Account Name:		DefaultAccount
+	Account Domain:		jivisha
+
+Process Information:
+	Process ID:		0x41c4
+	Process Name:		C:\Windows\System32\svchost.exe"
+"14-12-2026 21:30:08","4798","Microsoft-Windows-Security-Auditing","Log Always","User Account Management","jivisha","A user's local group membership was enumerated.
+
+Subject:
+	Security ID:		S-1-5-18
+	Account Name:		JIVISHA$
+	Account Domain:		WORKGROUP
+	Logon ID:		0x3E7
+
+User:
+	Security ID:		S-1-5-21-1064118178-836168352-3842648122-500
+	Account Name:		Administrator
+	Account Domain:		jivisha
+
+Process Information:
+	Process ID:		0x41c4
+	Process Name:		C:\Windows\System32\svchost.exe"
+"14-12-2026 21:30:08","4798","Microsoft-Windows-Security-Auditing","Log Always","User Account Management","jivisha","A user's local group membership was enumerated.
+
+Subject:
+	Security ID:		S-1-5-18
+	Account Name:		JIVISHA$
+	Account Domain:		WORKGROUP
+	Logon ID:		0x3E7
+
+User:
+	Security ID:		S-1-5-21-1064118178-836168352-3842648122-1001
+	Account Name:		jivis
+	Account Domain:		jivisha
+
+Process Information:
+	Process ID:		0x41c4
+	Process Name:		C:\Windows\System32\svchost.exe"
+"14-12-2026 21:30:08","4798","Microsoft-Windows-Security-Auditing","Log Always","User Account Management","jivisha","A user's local group membership was enumerated.
+
+Subject:
+	Security ID:		S-1-5-18
+	Account Name:		JIVISHA$
+	Account Domain:		WORKGROUP
+	Logon ID:		0x3E7
+
+User:
+	Security ID:		S-1-5-21-1064118178-836168352-3842648122-501
+	Account Name:		Guest
+	Account Domain:		jivisha
+
+Process Information:
+	Process ID:		0x41c4
+	Process Name:		C:\Windows\System32\svchost.exe"
+"14-12-2026 21:30:08","4798","Microsoft-Windows-Security-Auditing","Log Always","User Account Management","jivisha","A user's local group membership was enumerated.
+
+Subject:
+	Security ID:		S-1-5-18
+	Account Name:		JIVISHA$
+	Account Domain:		WORKGROUP
+	Logon ID:		0x3E7
+
+User:
+	Security ID:		S-1-5-21-1064118178-836168352-3842648122-503
+	Account Name:		DefaultAccount
+	Account Domain:		jivisha
+
+Process Information:
+	Process ID:		0x41c4
+	Process Name:		C:\Windows\System32\svchost.exe"
+"14-12-2026 21:30:08","4798","Microsoft-Windows-Security-Auditing","Log Always","User Account Management","jivisha","A user's local group membership was enumerated.
+
+Subject:
+	Security ID:		S-1-5-18
+	Account Name:		JIVISHA$
+	Account Domain:		WORKGROUP
+	Logon ID:		0x3E7
+
+User:
+	Security ID:		S-1-5-21-1064118178-836168352-3842648122-500
+	Account Name:		Administrator
+	Account Domain:		jivisha
+
+Process Information:
+	Process ID:		0x41c4
+	Process Name:		C:\Windows\System32\svchost.exe"
+"14-12-2026 21:30:07","4798","Microsoft-Windows-Security-Auditing","Log Always","User Account Management","jivisha","A user's local group membership was enumerated.
+
+Subject:
+	Security ID:		S-1-5-18
+	Account Name:		JIVISHA$
+	Account Domain:		WORKGROUP
+	Logon ID:		0x3E7
+
+User:
+	Security ID:		S-1-5-21-1064118178-836168352-3842648122-1001
+	Account Name:		jivis
+	Account Domain:		jivisha
+
+Process Information:
+	Process ID:		0x41c4
+	Process Name:		C:\Windows\System32\svchost.exe"
+"14-12-2026 21:30:07","4798","Microsoft-Windows-Security-Auditing","Log Always","User Account Management","jivisha","A user's local group membership was enumerated.
+
+Subject:
+	Security ID:		S-1-5-18
+	Account Name:		JIVISHA$
+	Account Domain:		WORKGROUP
+	Logon ID:		0x3E7
+
+User:
+	Security ID:		S-1-5-21-1064118178-836168352-3842648122-501
+	Account Name:		Guest
+	Account Domain:		jivisha
+
+Process Information:
+	Process ID:		0x41c4
+	Process Name:		C:\Windows\System32\svchost.exe"
+"14-12-2026 21:30:07","4798","Microsoft-Windows-Security-Auditing","Log Always","User Account Management","jivisha","A user's local group membership was enumerated.
+
+Subject:
+	Security ID:		S-1-5-18
+	Account Name:		JIVISHA$
+	Account Domain:		WORKGROUP
+	Logon ID:		0x3E7
+
+User:
+	Security ID:		S-1-5-21-1064118178-836168352-3842648122-503
+	Account Name:		DefaultAccount
+	Account Domain:		jivisha
+
+Process Information:
+	Process ID:		0x41c4
+	Process Name:		C:\Windows\System32\svchost.exe"
+"14-12-2026 21:30:07","4798","Microsoft-Windows-Security-Auditing","Log Always","User Account Management","jivisha","A user's local group membership was enumerated.
+
+Subject:
+	Security ID:		S-1-5-18
+	Account Name:		JIVISHA$
+	Account Domain:		WORKGROUP
+	Logon ID:		0x3E7
+
+User:
+	Security ID:		S-1-5-21-1064118178-836168352-3842648122-500
+	Account Name:		Administrator
+	Account Domain:		jivisha
+
+Process Information:
+	Process ID:		0x41c4
+	Process Name:		C:\Windows\System32\svchost.exe"
+"14-12-2026 21:30:07","4798","Microsoft-Windows-Security-Auditing","Log Always","User Account Management","jivisha","A user's local group membership was enumerated.
+
+Subject:
+	Security ID:		S-1-5-18
+	Account Name:		JIVISHA$
+	Account Domain:		WORKGROUP
+	Logon ID:		0x3E7
+
+User:
+	Security ID:		S-1-5-21-1064118178-836168352-3842648122-1001
+	Account Name:		jivis
+	Account Domain:		jivisha
+
+Process Information:
+	Process ID:		0x41c4
+	Process Name:		C:\Windows\System32\svchost.exe"
+"14-12-2026 21:30:07","4798","Microsoft-Windows-Security-Auditing","Log Always","User Account Management","jivisha","A user's local group membership was enumerated.
+
+Subject:
+	Security ID:		S-1-5-18
+	Account Name:		JIVISHA$
+	Account Domain:		WORKGROUP
+	Logon ID:		0x3E7
+
+User:
+	Security ID:		S-1-5-21-1064118178-836168352-3842648122-501
+	Account Name:		Guest
+	Account Domain:		jivisha
+
+Process Information:
+	Process ID:		0x41c4
+	Process Name:		C:\Windows\System32\svchost.exe"
+"14-12-2026 21:30:07","4798","Microsoft-Windows-Security-Auditing","Log Always","User Account Management","jivisha","A user's local group membership was enumerated.
+
+Subject:
+	Security ID:		S-1-5-18
+	Account Name:		JIVISHA$
+	Account Domain:		WORKGROUP
+	Logon ID:		0x3E7
+
+User:
+	Security ID:		S-1-5-21-1064118178-836168352-3842648122-503
+	Account Name:		DefaultAccount
+	Account Domain:		jivisha
+
+Process Information:
+	Process ID:		0x41c4
+	Process Name:		C:\Windows\System32\svchost.exe"
+"14-12-2026 21:30:07","4798","Microsoft-Windows-Security-Auditing","Log Always","User Account Management","jivisha","A user's local group membership was enumerated.
+
+Subject:
+	Security ID:		S-1-5-18
+	Account Name:		JIVISHA$
+	Account Domain:		WORKGROUP
+	Logon ID:		0x3E7
+
+User:
+	Security ID:		S-1-5-21-1064118178-836168352-3842648122-500
+	Account Name:		Administrator
+	Account Domain:		jivisha
+
+Process Information:
+	Process ID:		0x41c4
+	Process Name:		C:\Windows\System32\svchost.exe"
+"14-12-2026 21:30:04","5379","Microsoft-Windows-Security-Auditing","Log Always","User Account Management","jivisha","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1064118178-836168352-3842648122-1001
+	Account Name:		jivis
+	Account Domain:		JIVISHA
+	Logon ID:		0x3A74E087
+	Read Operation:		Enumerate Credentials
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager."
+"14-12-2026 21:30:04","5379","Microsoft-Windows-Security-Auditing","Log Always","User Account Management","jivisha","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1064118178-836168352-3842648122-1001
+	Account Name:		jivis
+	Account Domain:		JIVISHA
+	Logon ID:		0x3A74E087
+	Read Operation:		Enumerate Credentials
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager."
+"14-12-2026 21:30:04","5379","Microsoft-Windows-Security-Auditing","Log Always","User Account Management","jivisha","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1064118178-836168352-3842648122-1001
+	Account Name:		jivis
+	Account Domain:		JIVISHA
+	Logon ID:		0x3A74E087
+	Read Operation:		Enumerate Credentials
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager."
+"14-12-2026 21:30:04","5379","Microsoft-Windows-Security-Auditing","Log Always","User Account Management","jivisha","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1064118178-836168352-3842648122-1001
+	Account Name:		jivis
+	Account Domain:		JIVISHA
+	Logon ID:		0x3A74E087
+	Read Operation:		Enumerate Credentials
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager."
+"14-12-2026 21:30:04","5379","Microsoft-Windows-Security-Auditing","Log Always","User Account Management","jivisha","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1064118178-836168352-3842648122-1001
+	Account Name:		jivis
+	Account Domain:		JIVISHA
+	Logon ID:		0x3A74E087
+	Read Operation:		Enumerate Credentials
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager."
+"14-12-2026 21:30:03","5379","Microsoft-Windows-Security-Auditing","Log Always","User Account Management","jivisha","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1064118178-836168352-3842648122-1001
+	Account Name:		jivis
+	Account Domain:		JIVISHA
+	Logon ID:		0x3A74E087
+	Read Operation:		Enumerate Credentials
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager."
+"14-12-2026 21:30:03","5379","Microsoft-Windows-Security-Auditing","Log Always","User Account Management","jivisha","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1064118178-836168352-3842648122-1001
+	Account Name:		jivis
+	Account Domain:		JIVISHA
+	Logon ID:		0x3A74E087
+	Read Operation:		Enumerate Credentials
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager."
+"14-12-2026 21:30:03","5379","Microsoft-Windows-Security-Auditing","Log Always","User Account Management","jivisha","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1064118178-836168352-3842648122-1001
+	Account Name:		jivis
+	Account Domain:		JIVISHA
+	Logon ID:		0x3A74E087
+	Read Operation:		Enumerate Credentials
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager."
+"14-12-2026 21:30:03","5379","Microsoft-Windows-Security-Auditing","Log Always","User Account Management","jivisha","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1064118178-836168352-3842648122-1001
+	Account Name:		jivis
+	Account Domain:		JIVISHA
+	Logon ID:		0x3A74E087
+	Read Operation:		Enumerate Credentials
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager."
+"14-12-2026 21:30:03","5379","Microsoft-Windows-Security-Auditing","Log Always","User Account Management","jivisha","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1064118178-836168352-3842648122-1001
+	Account Name:		jivis
+	Account Domain:		JIVISHA
+	Logon ID:		0x3A74E087
+	Read Operation:		Enumerate Credentials
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager."
+"14-12-2026 21:30:03","5379","Microsoft-Windows-Security-Auditing","Log Always","User Account Management","jivisha","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1064118178-836168352-3842648122-1001
+	Account Name:		jivis
+	Account Domain:		JIVISHA
+	Logon ID:		0x3A74E087
+	Read Operation:		Enumerate Credentials
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager."
+"14-12-2026 21:30:02","5379","Microsoft-Windows-Security-Auditing","Log Always","User Account Management","jivisha","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1064118178-836168352-3842648122-1001
+	Account Name:		jivis
+	Account Domain:		JIVISHA
+	Logon ID:		0x3A74E087
+	Read Operation:		Enumerate Credentials
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager."
+"14-12-2026 21:30:02","5379","Microsoft-Windows-Security-Auditing","Log Always","User Account Management","jivisha","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1064118178-836168352-3842648122-1001
+	Account Name:		jivis
+	Account Domain:		JIVISHA
+	Logon ID:		0x3A74E087
+	Read Operation:		Enumerate Credentials
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager."
+"14-12-2026 21:30:02","5379","Microsoft-Windows-Security-Auditing","Log Always","User Account Management","jivisha","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1064118178-836168352-3842648122-1001
+	Account Name:		jivis
+	Account Domain:		JIVISHA
+	Logon ID:		0x3A74E087
+	Read Operation:		Enumerate Credentials
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager."
+"14-12-2026 21:30:02","5379","Microsoft-Windows-Security-Auditing","Log Always","User Account Management","jivisha","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1064118178-836168352-3842648122-1001
+	Account Name:		jivis
+	Account Domain:		JIVISHA
+	Logon ID:		0x3A74E087
+	Read Operation:		Enumerate Credentials
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager."
+"14-12-2026 21:30:02","5379","Microsoft-Windows-Security-Auditing","Log Always","User Account Management","jivisha","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1064118178-836168352-3842648122-1001
+	Account Name:		jivis
+	Account Domain:		JIVISHA
+	Logon ID:		0x3A74E087
+	Read Operation:		Enumerate Credentials
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager."
+"14-12-2026 21:30:02","5379","Microsoft-Windows-Security-Auditing","Log Always","User Account Management","jivisha","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1064118178-836168352-3842648122-1001
+	Account Name:		jivis
+	Account Domain:		JIVISHA
+	Logon ID:		0x3A74E087
+	Read Operation:		Enumerate Credentials
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager."
+"14-12-2026 21:30:02","5379","Microsoft-Windows-Security-Auditing","Log Always","User Account Management","jivisha","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1064118178-836168352-3842648122-1001
+	Account Name:		jivis
+	Account Domain:		JIVISHA
+	Logon ID:		0x3A74E087
+	Read Operation:		Enumerate Credentials
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager."
+"14-12-2026 21:30:02","5379","Microsoft-Windows-Security-Auditing","Log Always","User Account Management","jivisha","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1064118178-836168352-3842648122-1001
+	Account Name:		jivis
+	Account Domain:		JIVISHA
+	Logon ID:		0x3A74E087
+	Read Operation:		Enumerate Credentials
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager."
+"14-12-2026 21:30:01","5379","Microsoft-Windows-Security-Auditing","Log Always","User Account Management","jivisha","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1064118178-836168352-3842648122-1001
+	Account Name:		jivis
+	Account Domain:		JIVISHA
+	Logon ID:		0x3A74E087
+	Read Operation:		Enumerate Credentials
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager."
